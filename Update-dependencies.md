@@ -20,5 +20,4 @@ devenv update
 uv sync --upgrade
 git add devenv.lock uv.lock
 git commit -m "updated dependencies"
-git push
 ```
