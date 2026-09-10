@@ -1,5 +1,3 @@
-# Update dependencies
-
 ## Git submodules
 
 ```bash
