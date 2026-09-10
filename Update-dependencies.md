@@ -15,7 +15,9 @@ git add src/mkslides/assets/highlight.js
 git commit -m "Updated git submodules"
 ```
 
-``` Devenv and uv
+## Devenv and uv
+
+```bash
 devenv update
 uv sync --upgrade
 git add devenv.lock uv.lock
